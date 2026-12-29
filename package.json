@@ -2,7 +2,7 @@
   "name": "dsh-feiyu-bridge",
   "version": "0.4.0",
   "description": "Feiyu Bridge Windows client: authenticated outbound task bridge from AstrBot/QQ to the local DeepSeek Harness agent",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "src/index.js",
   "exports": {

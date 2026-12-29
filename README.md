@@ -188,4 +188,4 @@ docs/                       安装、配置、协议、安全、验证文档
 
 ## 许可
 
-MIT，见 [`LICENSE`](LICENSE)。
+本项目的自研代码采用 [MITNC-1.1（MIT + No Capture）](LICENSE) 许可。第三方内容保留原有许可。
